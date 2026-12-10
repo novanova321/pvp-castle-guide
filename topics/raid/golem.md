@@ -6,7 +6,7 @@
 - Placed golems **does not** take damage from Heartstrike, Crimson Beam, Raging Tempest, and Lightning Curtain
 - Placed golems **does not** aggro any unit (summons, servants, mobs, etc)
 - You can dash hit a placed golem with a pistol/bow/longbow for heal or mutant blood's ult cd reduction
-- Hits cannot be critical vs spawned golems
+- Hits cannot be critical vs placed golems
 - Can be ridden for 5 minutes
 - Hitting a player riding a golem does not give PvP combat debuff but taking damage from a golem does[^0]
 - Can cancel skill animations as soon as it deals the damage
