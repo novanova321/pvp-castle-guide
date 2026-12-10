@@ -2,7 +2,11 @@
 
 - Needs <ins>2 minutes 30 seconds</ins> to be ready
 - Placed golems have 1750 health
-- Spawned golems despawns after 10 minutes
+- Placed golems despawns after 10 minutes
+- Placed golems **does not** take damage from Heartstrike, Crimson Beam, Raging Tempest, and Lightning Curtain
+- Placed golems **does not** aggro any unit (summons, servants, mobs, etc)
+- You can dash hit a placed golem with a pistol/bow/longbow for heal or mutant blood's ult cd reduction
+- Hits cannot be critical vs spawned golems
 - Can be ridden for 5 minutes
 - Hitting a player riding a golem does not give PvP combat debuff but taking damage from a golem does[^0]
 - Can cancel skill animations as soon as it deals the damage
